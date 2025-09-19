@@ -1,0 +1,223 @@
+import math
+PI = math.pi
+
+print("Wybierz figurę")
+print("a - figury płaskie")
+print("b - bryły ")
+print("c - cos tam jeszcze XD")
+
+inp = input("a LUB b ? ")
+
+if inp == "a":
+    print('''
+    Wybierz figurę:
+    a - pole kwadratu
+    b - pole prostokąta
+    c - pole równoległoboku
+    d - pole trapezu
+    e - pole trójkąta
+    f - pole trójkąta równobocznego
+    g - pole koła
+    h - pole rombu (podstawa × wysokość)
+    i - pole rombu (przekątne)
+    A - obwód kwadratu
+    B - obwód prostokąta
+    C - obwód równoległoboku
+    D - obwód trapezu
+    E - obwód trójkąta
+    F - obwód trójkąta równobocznego
+    G - obwód koła
+    H - obwód rombu
+    1 - wysokość trójkąta równobocznego
+    2 - przekątna kwadratu
+    3 - twierdzenie pitagorasa                                                                         
+    ''')
+
+    inp = input("Wybór: ")
+
+    if inp == "a":
+        a = float(input("Podaj bok kwadratu: "))
+        print(f"Pole kwadratu to {a*2}")
+
+    elif inp == "b":
+      a = float(input("Podaj podstawę prostokąta: "))
+      b = float(input("podaj bok prostokąta: "))
+      print(f"Pole prostokąta to {a*b}")
+
+    elif inp == "c":
+       a = float(input("podaj podstawę równoległoboku: "))
+       h = float(input("podaj wysokość równoległoboku: "))
+       print(f"Pole równoległoboku to {a*h}")
+    
+    elif inp == "d":
+       a = float(input("podaj 1 podstawę: "))
+       b = float(input("podaj 2 podstawę: "))
+       h = float(input("podaj wyskokość: "))
+       print(f"Pole trapezu to {((a+b)*h)/2}")
+
+    elif inp == "e":
+       a = float(input("podaj postawę trójkąta: "))
+       h = float(input("podaj wysokość trójkąta: "))
+       print(f"Pole trójkąta to {(a*h)/2}")
+
+    elif inp == "f":
+       a = float(input("podaj bok trójkąta: "))
+       print(f"Pole trójkąta równobocznego to {((a**2)*(3**0.5))/4}")
+
+    elif inp == "g":
+       r = float(input("podaj promień koła: "))
+       print(f"Pole koła to {PI*(r**2)}")
+
+    elif inp == "h":
+       a = float(input("podaj podstawę rombu: "))
+       h = float(input("podaj wysokość rombu: "))
+       print(f"Pole rombu to {a*h}")
+
+    elif inp == "i":
+       e = float(input("podaj 1 przekątną: "))
+       f = float(input("podaj 2 przekątną: "))
+       print(f"Pole rombu to {(e*f)/2}")
+
+    elif inp =="A":
+       a = float(input("podaj bok kwadratu: "))
+       print(f"Obwód kwadratu to {a*4}")
+
+    elif inp =="B":
+       a = float(input("podaj bok prostokąta: "))
+       b = float(input("podaj drugi bok prostokąta: "))
+       print(f"Obwód prostokąta to {(a*2)+(b*2)}")
+
+    elif inp =="C":
+       a = float(input("podaj bok równoległoboku: "))
+       b = float(input("podaj drugi bok równoległoboku: "))
+       print(f"Obwód równoległoboku to {(a*2)+(b*2)}")
+    
+    elif inp =="D":
+       a = float(input("podaj pierwszą podstawę trapezu: "))
+       b = float(input("podaj drugą podstawę trapezu: "))
+       c = float(input("podaj bok trapezu: "))
+       d = float(input("podaj drugi bok trapezu: "))
+       print(f"Obwód trapezu to {a+b+c+d}")
+
+    elif inp =="E":
+       a = float(input("podaj pierwszy bok trójkąta: "))
+       b = float(input("podaj drugi bok trójkąta: "))
+       c = float(input("podaj trzeci bok trójkąta: "))
+       print(f"Obwód trójkąta to {a+b+c}")
+
+    elif inp =="F":
+       a = float(input("podaj bok trójkąta równobocznego: "))
+       print(f"Obwód trójkąta równobocznego to {a*3}")
+
+    elif inp =="G":
+       r = float(input("podaj promień koła: "))
+       print(f"Obwód trójkąta to {2*PI*r}")
+
+    elif inp =="H":
+       a = float(input("podaj bok rombu: "))
+       print(f"Obwód rombu to {a*4}")
+                                       
+    elif inp == "1":
+       a = float(input("podaj bok trójkąta: ")) 
+       print(f"Wysokość trójkąta równobocznego to {(3**0.5/2)*a}") 
+
+    elif inp == "2":
+       a = float(input("podaj bok kwadratu: ")) 
+       print(f"Przekątna kwadratu to {a*(2**0.5)}") 
+
+    elif inp == "3":
+       a = float(input("podaj pierwszy bok trójkąta: ")) 
+       b = float(input("podaj drugi bok trójkąta: "))
+       print(f"Przeciw prostokątna to {(a**2)+(b**2)}")
+
+elif inp == "b":
+    print('''
+    Wybierz figurę:
+    a - objętość sześcianu
+    b - objętość prostopadłościanu
+    c - objętość graniastosłupa
+    d - objętość ostrosłupa
+    e - objętość walca
+    f - objętość stożka
+    g - objętość kuli
+    A - pole powierzchni sześcianu
+    B - pole powierzchni prostopadłościanu
+    C - pole powierzchni graniastosłupa
+    D - pole powierzchni ostrosłupa
+    E - pole powierzchni walca
+    F - pole powierzchni stożka
+    G - pole powierzchni kuli                                                      
+    ''')
+
+    inp = input("Wybór: ") 
+
+    if inp == "a":
+       a = float(input("podaj krawędz sześćainu: "))
+       print(f"Objętość sześcianu to {a**3}")
+
+    elif inp == "b":
+       a = float(input("podaj pierwszy bok: "))    
+       b = float(input("podaj drugi bok: "))   
+       c = float(input("podaj trzeci bok: "))  
+       print(f"Objętość prostopadłośćianu to {a*b*c}")
+
+    elif inp == "c":
+       a = float(input("podaj pierwszy bok podstawy: "))    
+       b = float(input("podaj drugi bok podstaw: "))   
+       h = float(input("podaj wysokość: "))  
+       print(f"Objętość graniastosłupa to {(a*b)*h}")
+
+    elif inp == "d":
+       a = float(input("podaj pierwszy bok podstawy: "))    
+       b = float(input("podaj drugi bok podstawy: "))   
+       h = float(input("podaj wysokość: "))  
+       print(f"Objętość ostrosłupa to {((a*b)/3)*h}")
+
+    elif inp == "e":
+       r = float(input("podaj promień podstawy: "))    
+       h = float(input("podaj wysokość: "))  
+       print(f"Objętość walca to {(PI*(r**2))*h}") 
+
+    elif inp == "f":
+       r = float(input("podaj promień podstawy: "))    
+       h = float(input("podaj wysokość: "))  
+       print(f"Objętość stożka to {((PI*(r**2))/3)*h}")
+
+    elif inp == "g":
+       r = float(input("podaj promień: "))      
+       print(f"Objętość kuli to {(4/3)*PI*(r**3)}")
+
+    elif inp == "A":
+       a = float(input("podaj krawędz sześcianu: "))      
+       print(f"Pole powierzchi sześcianu to {6*(a**2)}")
+
+    elif inp == "B":
+       a = float(input("podaj pierwszą krawędz: "))    
+       b = float(input("podaj drugą: "))
+       c = float(input("podaj trzecią krawędz: ")) 
+       print(f"Pole powierzchni prostopadłośćianu to {(2*(a*b))+(2*(a*c))+(2*(b*c))}")
+
+    elif inp == "C":
+       a = float(input("podaj pierwszą krawędz: "))    
+       b = float(input("podaj drugą: "))
+       c = float(input("podaj trzecią krawędz: ")) 
+       print(f"Pole powierzchni graniastosłupa to {(2*(a*b))+(2*(a*c))+(2*(b*c))}")     
+
+    elif inp == "D":
+       a = float(input("podaj krawędz: "))    
+       h = float(input("podaj wysokość boku: "))
+       print(f"Pole powierzchni ostrosłupa to {(a**2)+((a*h)*4)}")
+
+    elif inp == "E":
+       r = float(input("podaj promień: "))    
+       h = float(input("podaj wysokość: "))
+       print(f"Pole powierzchni walca to {((2*PI)*r**2)+((2*PI)*r)*h}")
+
+    elif inp == "F":
+       r = float(input("podaj promień: "))
+       l = float(input("podaj tworzącą stożka: "))    
+       print(f"Pole powierzchni stożka to {PI*(r**2)+(PI*r*l)}")
+
+    elif inp == "G":
+       r = float(input("podaj promień: "))    
+       print(f"Pole powierzchni kuli to {4*PI*(r**2)}") 
